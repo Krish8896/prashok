@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prashok Developers — real estate, residential plot development, villas, construction and joint venture opportunities across Tamil Nadu.">
+  <meta name="theme-color" content="#0b2d52">
+  <title>Prashok Developers | Plan • Design • Build</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0b2d52;--blue:#155b9a;--sky:#eaf3fb;--gold:#d7a84b;--ink:#17283a;--muted:#617184;--white:#fff;--line:#e5ebf1;--shadow:0 18px 55px rgba(11,45,82,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff;line-height:1.6}h1,h2,h3,.brand{font-family:Manrope,sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}
+    .topbar{background:var(--navy);color:#dce9f6;font-size:12px;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    html{scroll-padding-top:92px}
+    header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);z-index:20;border-bottom:1px solid var(--line)}.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{display:flex;align-items:center;max-width:310px}.navlinks{display:flex;align-items:center;gap:clamp(12px,1.6vw,24px);margin:0;padding:0;list-style:none;font-size:14px;font-weight:700;color:#31465d}.navlinks a{display:flex;min-height:44px;align-items:center;justify-content:center;text-align:center}.navlinks a:hover{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:7px;padding:13px 19px;background:var(--navy);color:white;font-weight:700;font-size:13px;border:1px solid var(--navy);transition:.2s}.nav-cta:hover,.btn:hover{background:var(--blue);transform:translateY(-1px)}
+    .hero{position:relative;min-height:640px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(6,29,55,.94) 0%,rgba(6,29,55,.78) 45%,rgba(6,29,55,.18) 100%),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85') center/cover}.hero-content{padding:100px 0;max-width:690px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#e7c77e;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800}.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}h1{font-size:clamp(42px,6vw,70px);line-height:1.08;letter-spacing:-2.5px;margin:22px 0}.hero p{font-size:17px;color:#e1eaf3;max-width:560px;margin:0 0 30px}.btn.gold{background:var(--gold);border-color:var(--gold);color:#122b45}.btn.outline{background:transparent;border-color:#ffffff88;margin-left:10px}.hero-note{margin-top:46px;display:flex;gap:26px;flex-wrap:wrap;color:#e8eff7;font-size:12px}.hero-note span:before{content:"✓";color:#e7c77e;margin-right:8px;font-weight:900}
+    .trust{background:#f5f8fb;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:23px 0;gap:20px}.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;color:#35516c;font-weight:700;font-size:13px}.trust-item b{font-size:22px;color:var(--blue)}
+    section{padding:94px 0}.section-head{max-width:680px;margin-bottom:38px}.kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:800}.section-head h2{font-size:clamp(30px,4vw,44px);line-height:1.15;letter-spacing:-1.2px;color:var(--navy);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about-photo{min-height:480px;border-radius:10px;background:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85') center/cover;position:relative;box-shadow:var(--shadow)}.photo-caption{position:absolute;bottom:22px;left:22px;background:white;padding:17px 21px;border-radius:7px;box-shadow:var(--shadow);font-size:13px;font-weight:700;color:var(--navy)}.about-copy h2{font-size:39px;line-height:1.15;letter-spacing:-1px;color:var(--navy);margin:12px 0 18px}.about-copy p{color:var(--muted)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:26px 0}.checks span{font-size:13px;font-weight:700;color:#30475e}.checks span:before{content:"✓";color:var(--blue);margin-right:9px}
+    .services{background:#f5f8fb}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.service-card{background:#fff;border:1px solid var(--line);padding:26px 22px;border-radius:9px;transition:.25s}.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d9eb}.service-icon{width:48px;height:48px;border-radius:9px;background:var(--sky);display:grid;place-items:center;color:var(--blue);font-size:23px}.service-card h3{font-size:17px;color:var(--navy);margin:20px 0 8px}.service-card p{font-size:13px;color:var(--muted);margin:0}
+    .projects-intro{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px}.projects-intro .section-head{margin:0}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.project-card{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:white}.project-img{height:270px;background-size:cover;background-position:center}.project-card:nth-child(1) .project-img{background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=85')}.project-card:nth-child(2) .project-img{background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85')}.project-body{padding:25px}.project-body h3{margin:0 0 8px;color:var(--navy);font-size:20px}.project-body p{margin:0;color:var(--muted);font-size:13px}.tag{display:inline-block;margin-bottom:13px;color:var(--blue);background:var(--sky);padding:5px 9px;border-radius:4px;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+    .jv{background:var(--navy);color:white;position:relative;overflow:hidden}.jv:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff20;border-radius:50%;right:-80px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}.jv .container{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:40px}.jv h2{font-size:clamp(30px,4vw,45px);line-height:1.12;margin:12px 0}.jv p{color:#c8d7e6;max-width:610px}.jv .kicker{color:#e7c77e}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}.step{border-top:2px solid #d9e5f0;padding-top:18px}.step b{font-family:Manrope;font-size:30px;color:#c0d4e7}.step h3{font-size:16px;color:var(--navy);margin:8px 0}.step p{font-size:13px;color:var(--muted);margin:0}
+    .contact{background:#f5f8fb}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px}.contact-info h2{font-size:40px;line-height:1.1;color:var(--navy);margin:12px 0}.contact-info p{color:var(--muted)}.contact-line{display:flex;gap:13px;margin:23px 0;align-items:flex-start}.contact-line b{display:block;color:var(--navy);font-size:13px}.contact-line small{color:var(--muted)}.contact-form{background:#fff;padding:30px;border-radius:10px;box-shadow:var(--shadow)}.contact-form h3{margin:0 0 20px;color:var(--navy);font-size:22px}.field{margin-bottom:15px}.field label{display:block;font-size:12px;font-weight:700;color:#42566b;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:13px;border:1px solid #dce4ec;border-radius:6px;font:inherit;font-size:13px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue)}.field textarea{min-height:100px;resize:vertical}.contact-form .btn{width:100%;cursor:pointer}
+    footer{background:#071f39;color:#d7e3ef;padding:45px 0 22px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:32px}.footer-brand img{width:245px;background:white;border-radius:5px;padding:5px}.footer-brand p,.footer-col p{font-size:12px;color:#aebfd0;max-width:330px}.footer-col h4{color:#fff;margin:0 0 15px;font-size:13px}.footer-col a{display:block;color:#b9c9d8;font-size:12px;margin:8px 0}.copyright{border-top:1px solid #ffffff20;padding-top:18px;color:#91a8bd;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.whatsapp{position:fixed;right:22px;bottom:22px;background:#1eae62;color:#fff;padding:14px 18px;border-radius:50px;box-shadow:0 8px 24px #0003;z-index:30;font-size:13px;font-weight:800}
+    @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.process-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:680px){.topbar .container{justify-content:center}.hero{min-height:590px;background-position:58% center}.hero-content{padding:75px 0}.hero p{font-size:15px}.trust-grid{grid-template-columns:1fr;padding:15px 0;gap:10px}.trust-item{justify-content:flex-start}section{padding:68px 0}.about-grid,.contact-grid{grid-template-columns:1fr}.about-photo{min-height:330px;order:2}.about-copy h2,.contact-info h2{font-size:32px}.cards{grid-template-columns:1fr 1fr;gap:11px}.service-card{padding:18px 14px}.project-grid{grid-template-columns:1fr}.project-img{height:220px}.projects-intro{display:block}.projects-intro .btn{margin-top:18px}.jv .container{display:block}.jv .btn{margin-top:10px}.process-grid{gap:20px}.footer-grid{grid-template-columns:1fr;gap:24px}.contact-form{padding:22px}.checks{grid-template-columns:1fr}.whatsapp{right:12px;bottom:12px;padding:12px 15px}}
+    .nav .logo{flex:none;min-width:0;min-height:44px;gap:10px;color:var(--navy);line-height:1}
+    .nav .logo img{display:block;width:clamp(104px,23vw,232px);max-width:100%;height:auto;object-fit:contain}
+    .nav .logo img,.footer-brand img{
+      border-radius:0;
+      mask-image:linear-gradient(to right,transparent,#000 8px,#000 calc(100% - 8px),transparent),
+                 linear-gradient(to bottom,transparent,#000 5px,#000 calc(100% - 4px),transparent);
+      mask-composite:intersect;
+    }
+    .nav nav{min-width:0;margin-inline-start:auto;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#9cb2c8 transparent}
+    .navlinks{white-space:nowrap}
+    .navlinks a{padding-inline:3px}
+    .logo-wordmark{display:grid;gap:4px;font-family:Manrope,sans-serif;font-size:20px;font-weight:800;letter-spacing:.035em}
+    .logo-wordmark span{font-size:14px;letter-spacing:.105em}
+    .logo:focus-visible,.navlinks a:focus-visible{outline:2px solid var(--blue);outline-offset:-2px;border-radius:4px}
+    .footer-brand img{display:block;width:270px;max-width:100%;height:auto;object-fit:contain;padding:0}
+    .nav .logo img[hidden],.footer-brand img[hidden],.logo-wordmark[hidden]{display:none}
+    @media(max-width:960px){
+      html{scroll-padding-top:82px}
+      .nav{min-height:72px;gap:clamp(10px,2vw,20px)}
+      .nav-cta{display:none}
+    }
+    .service-card--design p{font-size:14px}
+    .service-card--design h3{overflow-wrap:anywhere}
+    .service-card{
+      --service-photo-height:clamp(116px,18vw,180px);
+      position:relative;isolation:isolate;overflow:hidden;
+      padding-top:calc(var(--service-photo-height) - 24px);
+    }
+    .service-card::before,.service-photo{
+      position:absolute;inset:0 0 auto;width:100%;height:var(--service-photo-height);z-index:-1;
+    }
+    .service-card::before{content:"";background:linear-gradient(135deg,#bed5e9,var(--navy))}
+    .service-photo{display:block;object-fit:cover}
+    .service-photo[hidden]{display:none}
+    .service-card h3{margin-top:12px}
+    .service-icon{
+      width:56px;height:56px;border:1px solid #cbddee;border-radius:12px;color:var(--navy);
+      background:linear-gradient(#155b9a0c 1px,transparent 1px) center/8px 8px,
+                 linear-gradient(90deg,#155b9a0c 1px,transparent 1px) center/8px 8px,
+                 linear-gradient(145deg,#f4f9fe,#e3eef9);
+      box-shadow:0 2px 6px #0b2d5226,inset 0 1px 0 #fff;
+    }
+    .service-icon svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+    .service-icon .icon-accent{fill:#f3dbab}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service-card{transition:none}.service-card:hover{transform:none}}
+    .whatsapp{display:inline-flex;align-items:center;gap:8px;min-height:44px;background:#087446;font-size:14px}
+    .whatsapp svg{flex:none}
+    .whatsapp:focus-visible{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--navy)}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Real Estate • Construction • Development</span><span>Coimbatore, Tamil Nadu &nbsp; | &nbsp; <a href="tel:+919047877777">+91 9047877777</a></span></div></div>
+  <header><div class="container nav">
+    <a class="logo" href="#home" aria-label="Prashok Developers home">
+      <img src="./assets/prashok-logo-clean.webp" alt="" width="615" height="182" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <span class="logo-wordmark" hidden>PRASHOK <span>DEVELOPERS</span></span>
+    </a>
+    <nav aria-label="Main navigation"><ul class="navlinks" style="padding-left: 0px; width: 100%">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#services">SERVICES</a></li>
+      <li><a href="#projects">PROJECTS</a></li>
+      <li><a href="#joint-venture">JOINT VENTURE</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul></nav>
+    <a class="nav-cta" href="#contact">ENQUIRE NOW ↗</a>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="container"><div class="hero-content">
+      <span class="eyebrow">Plan • Design • Build</span>
+      <h1>Building Dreams.<br>Creating Landmarks.</h1>
+      <p>Thoughtful real estate development and dependable construction solutions — helping you move from a piece of land to a place you can call your own.</p>
+      <a class="btn gold" href="#projects">Explore Properties ↗</a><a class="btn outline" href="#contact">Talk to Our Team</a>
+      <div class="hero-note"><span>Residential Plots</span><span>Independent Villas</span><span>Construction</span></div>
+    </div></div></section>
+    <div class="trust"><div class="container trust-grid"><div class="trust-item"><b>⌂</b> Real Estate Development</div><div class="trust-item"><b>▦</b> Design & Construction</div><div class="trust-item"><b>◇</b> Landowner Partnerships</div></div></div>
+    <section id="about"><div class="container about-grid"><div class="about-photo"><div class="photo-caption">PLAN • DESIGN • BUILD</div></div><div class="about-copy"><span class="kicker">About Prashok Developers</span><h2>Spaces planned with purpose. Built with care.</h2><p>Prashok Developers brings real estate and construction services together. We work across residential plot development, independent villas, building construction and landowner joint venture opportunities.</p><p>Our focus is clear communication, practical planning and quality-led execution at every stage of a project.</p><div class="checks"><span>Property development</span><span>Residential construction</span><span>2D & 3D design support</span><span>Joint venture proposals</span></div><a class="btn" href="#contact">Get to Know Us ↗</a></div></div></section>
+    <section class="services" id="services"><div class="container"><div class="section-head"><span class="kicker">What We Do</span><h2>Integrated real estate & construction services</h2><p>From land development to home construction, connect with one team for your next property project.</p></div>
+      <div class="cards">
+        <article class="service-card">
+          <img class="service-photo" src="./assets/services/plot-development.webp" alt="Illustrative aerial view of green plots beside a winding road, with wooded foothills in the distance" width="760" height="500" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="m3 18 13-7 13 7-13 7zM3 23l13 7 13-7"/><path class="icon-accent" d="M22 10c0 3.6-6 8-6 8s-6-4.4-6-8a6 6 0 0 1 12 0Z"/><circle cx="16" cy="10" r="1.8"/></svg></div>
+          <h3>Plot Development</h3><p>Residential plotted developments with a focus on planning, access and buyer needs.</p>
+        </article>
+        <article class="service-card">
+          <img class="service-photo" src="./assets/services/villa-development.webp" alt="" width="760" height="500" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="m2.5 14.5 10-8 10 8M5 13v14h23V17l-8-3M3 27h27"/><path class="icon-accent" d="M10 27v-8h5v8"/><path d="M19 19h5v4h-5z"/><circle cx="25.5" cy="7" r="2.5" class="icon-accent"/></svg></div>
+          <h3>Villa Development</h3><p>Independent homes and villa projects designed around modern living.</p>
+        </article>
+        <article class="service-card">
+          <img class="service-photo" src="./assets/services/construction.webp" alt="" width="314" height="314" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M3 28h26M9 28V5h5v23M4 10h24l-7-5H9l-5 5Zm22 0v7m0 0v2a2 2 0 0 1-4 0M9 16l5-5m-5 11 5-5m-5 11 5-5"/><path class="icon-accent" d="M18 28v-4h10v4"/></svg></div>
+          <h3>Construction</h3><p>Residential and commercial building construction with design coordination.</p>
+        </article>
+        <article class="service-card">
+          <img class="service-photo" src="./assets/services/joint-ventures.webp" alt="" width="314" height="314" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="m5 10 6-1 4 3m-9 7 7 6a2 2 0 0 0 2.7 0l6.1-5.7a2 2 0 0 0 0-2.8l-4.5-4.4-3 2.5a2 2 0 0 1-2.8-2.8l3.2-3a4 4 0 0 1 3.9-.8l6.3 2M22 19l4-1M12 20l4.5 4M15 17.5l4.1 4"/><path class="icon-accent" d="m2.5 9 4.5.6-1.3 10-4.2-.6zm27 0-4.5.6 1.3 10 4.2-.6z"/></svg></div>
+          <h3>Joint Ventures</h3><p>Development partnership discussions for landowners and investors.</p>
+        </article>
+        <article class="service-card service-card--design">
+          <img class="service-photo" src="./assets/services/floor-plans.webp" alt="" width="314" height="314" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><rect x="4" y="4" width="24" height="24" rx="1.5"/><path class="icon-accent" d="M4 5.5A1.5 1.5 0 0 1 5.5 4H15v10H4Z"/><path d="M15 14v4m0 5v5m0-14h5m5 0h3m-9 8h9M8 18h3m-3 4h3"/></svg></div>
+          <h3>Floor Plans</h3><p>See how rooms, entrances, and circulation fit together before you build.</p>
+        </article>
+        <article class="service-card service-card--design">
+          <img class="service-photo" src="./assets/services/exterior-elevations.webp" alt="Concept visualization of a wide contemporary façade with stone cladding, timber screens, and full-height glazing" width="760" height="500" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M2.5 27h27M6 27V11l10-5v21m0-16h8v16M9 13h3m-3 4h3m-3 4h3M3 7v16m-1.5-16h3m-3 16h3"/><path class="icon-accent" d="M19 14h3v5h-3zM19 27v-4h3v4"/></svg></div>
+          <h3>Exterior Elevations</h3><p>Visualize the building’s façade, proportions, and exterior finishes.</p>
+        </article>
+        <article class="service-card service-card--design">
+          <img class="service-photo" src="./assets/services/interior-designs.webp" alt="" width="314" height="314" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M5 16v-3a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v3M5 26v-3m13 3v-3m3 3h8m-4 0V13"/><path class="icon-accent" d="M21 13h8l-2-7h-4zM3 17a2 2 0 1 1 4 0v2h9v-2a2 2 0 1 1 4 0v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+          <h3>Interior Designs</h3><p>Plan furniture layouts, materials, colors, and lighting for each room.</p>
+        </article>
+        <article class="service-card service-card--design">
+          <img class="service-photo" src="./assets/services/walkthroughs.webp" alt="" width="314" height="314" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M3 8h26v17H3zM3 8l7 5m19-5-7 5m7 12-7-5M3 25l7-5"/><path class="icon-accent" d="m13 11 8 5.5-8 5.5z"/></svg></div>
+          <h3>3D Walkthroughs</h3><p>Explore the proposed building room by room in a guided 3D walkthrough.</p>
+        </article>
+        <article class="service-card service-card--design">
+          <img class="service-photo" src="./assets/services/structural-drawings.webp" alt="" width="314" height="314" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path class="icon-accent" d="M4 24h24v4H4zM5 5h22v4H5z"/><path d="M7 9v15m4-15v15m10-15v15m4-15v15M11 9l10 15M21 9 11 24"/></svg></div>
+          <h3>Structural Drawings</h3><p>Drawings showing foundations, columns, beams, and slabs for construction coordination.</p>
+        </article>
+        <article class="service-card service-card--design">
+          <img class="service-photo" src="./assets/services/panoramic-views.webp" alt="" width="314" height="314" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M3 11q13 5 26 0v13q-13 5-26 0zm0 11 7-5 6 4 6-4 7 5M7 7c5-3 13-3 18 0m-4-4 4 4-5 2"/><circle class="icon-accent" cx="16" cy="17.5" r="1.5"/></svg></div>
+          <h3>Panoramic Views</h3><p>Look around a proposed space from a single viewpoint with a 360° visualization.</p>
+        </article>
+        <article class="service-card service-card--design">
+          <img class="service-photo" src="./assets/services/electrical-plumbing.webp" alt="" width="314" height="314" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path class="icon-accent" d="m11 4-7 11h6l-1 8 7-11h-6z"/><path d="M18 6h8m-4 0v5m-4 0h8m-6 0v3h-4m8-3v3h3a2 2 0 0 1 2 2v3h-5v-2m2.5 5.5s-2.5 2.8-2.5 4.1a2.5 2.5 0 0 0 5 0c0-1.3-2.5-4.1-2.5-4.1Z"/></svg></div>
+          <h3>Electrical &amp; Plumbing Drawings</h3><p>Layouts for lighting, outlets, water supply, and drainage.</p>
+        </article>
+      </div></div></section>
+    <section id="projects"><div class="container"><div class="projects-intro"><div class="section-head"><span class="kicker">Property Opportunities</span><h2>Find a place to begin.</h2><p>Explore our residential plot and villa offerings. Contact us for current project details and availability.</p></div><a class="btn" href="#contact">Request Details ↗</a></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-img" role="img" aria-label="Green residential land"></div><div class="project-body"><span class="tag">Residential Plots</span><h3>Plots for Your Future</h3><p>Enquire about residential land opportunities, location details, approvals and availability.</p></div></article>
+        <article class="project-card"><div class="project-img" role="img" aria-label="Contemporary independent villa"></div><div class="project-body"><span class="tag">Independent Villas</span><h3>Homes Made for Living</h3><p>Discover villa options and discuss a home that suits your requirements and budget.</p></div></article>
+      </div></div></section>
+    <section class="jv" id="joint-venture"><div class="container"><div><span class="kicker">Landowner Partnerships</span><h2>Have land? Let's develop<br>its potential together.</h2><p>We welcome discussions with landowners interested in residential development and joint venture opportunities across Tamil Nadu. Share your location and land details to start a conversation.</p></div><a class="btn gold" href="#contact">Discuss a Joint Venture ↗</a></div></section>
+    <section><div class="container"><div class="section-head"><span class="kicker">Our Approach</span><h2>A clear process from first conversation to handover.</h2></div><div class="process-grid">
+      <div class="step"><b>01</b><h3>Understand</h3><p>We learn about your land, property goals or construction requirements.</p></div>
+      <div class="step"><b>02</b><h3>Plan</h3><p>We discuss feasibility, design direction, scope and next steps.</p></div>
+      <div class="step"><b>03</b><h3>Develop</h3><p>Project coordination and execution aligned with the agreed scope.</p></div>
+      <div class="step"><b>04</b><h3>Deliver</h3><p>We keep communication clear through the project journey.</p></div>
+    </div></div></section>
+    <section class="contact" id="contact"><div class="container contact-grid"><div class="contact-info"><span class="kicker">Get in Touch</span><h2>Let's discuss your next project.</h2><p>Looking for a plot, a villa, construction support or a development partner? Send us your enquiry.</p>
+      <div class="contact-line"><span>☎</span><div><b>Call us</b><small><a href="tel:+919047877777">+91 9047877777</a></small></div></div>
+      <div class="contact-line"><span>⌖</span><div><b>Location</b><small>Coimbatore, Tamil Nadu, India<br>Serving enquiries across Tamil Nadu</small></div></div>
+      <div class="contact-line"><span>◷</span><div><b>Business enquiries</b><small>Call or WhatsApp to arrange a discussion.</small></div></div>
+    </div>
+    <form class="contact-form" id="enquiryForm"><h3>Send an Enquiry</h3>
+      <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Enter your name"></div>
+      <div class="field"><label for="phone">Mobile number *</label><input id="phone" name="phone" required inputmode="tel" placeholder="Enter your mobile number"></div>
+      <div class="field"><label for="interest">I am interested in *</label><select id="interest" name="interest" required><option value="">Choose an enquiry type</option><option>Residential plots</option><option>Independent villas</option><option>Construction</option><option>Joint venture / landowner partnership</option><option>Other</option></select></div>
+      <div class="field"><label for="message">Your message</label><textarea id="message" name="message" placeholder="Tell us briefly what you are looking for"></textarea></div>
+      <button class="btn" type="submit">Send via WhatsApp ↗</button>
+      <p style="font-size:11px;color:#718096;margin:12px 0 0">This form opens WhatsApp with your enquiry details. No information is stored on this demo website.</p>
+    </form></div></section>
+  </main>
+  <footer><div class="container"><div class="footer-grid"><div class="footer-brand"><img src="./assets/prashok-logo-clean.webp" alt="Prashok Developers — Plan, Design, Build" width="615" height="182" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><strong hidden>Prashok Developers</strong><p>Real estate development and construction solutions. Plan • Design • Build.</p></div><div class="footer-col"><h4>Quick Links</h4><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#projects">Property Opportunities</a><a href="#joint-venture">Joint Ventures</a></div><div class="footer-col"><h4>Contact</h4><a href="tel:+919047877777">+91 9047877777</a><p>Coimbatore, Tamil Nadu, India</p></div></div><div class="copyright"><span>© <span id="year"></span> Prashok Developers. All rights reserved.</span><span>Plan • Design • Build</span></div></div></footer>
+  <a class="whatsapp" href="https://wa.me/919047877777?text=Hello%20Prashok%20Developers%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.297-.497.1-.198.05-.372-.025-.52-.074-.15-.668-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.793.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.718 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.42 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.258c.001-5.45 4.437-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.898 9.82 9.82 0 0 1 2.893 6.994c-.002 5.45-4.437 9.883-9.885 9.883m8.413-18.297A11.82 11.82 0 0 0 12.051 0C5.495 0 .16 5.335.157 11.893c0 2.096.548 4.142 1.588 5.945L.057 24l6.304-1.654a11.88 11.88 0 0 0 5.69 1.45h.005c6.556 0 11.891-5.335 11.894-11.893a11.82 11.82 0 0 0-3.485-8.415"/>
+    </svg>
+    WhatsApp Us
+  </a>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const d=new FormData(e.target);
+      const msg=`Hello Prashok Developers,%0A%0AName: ${encodeURIComponent(d.get('name'))}%0AMobile: ${encodeURIComponent(d.get('phone'))}%0AInterested in: ${encodeURIComponent(d.get('interest'))}%0AMessage: ${encodeURIComponent(d.get('message')||'Not provided')}`;
+      window.open('https://wa.me/919047877777?text='+msg,'_blank','noopener');
+    });
+  </script>
+</body>
+</html>
